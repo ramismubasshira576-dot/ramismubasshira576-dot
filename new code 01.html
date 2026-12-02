@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Beautiful Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            color: white;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255,255,255,0.15);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px #33333355;
+        }
+
+        h1 {
+            text-align: center;
+            color: #fff;
+            font-size: 38px;
+        }
+
+        p {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        h2 {
+            color: #ffe082;
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+        }
+
+        ul {
+            background: #ffffff22;
+            padding: 25px 45px;
+            border-radius: 12px;
+            line-height: 2.2;
+        }
+
+        li:hover {
+            color: #ffe082;
+            transform: translateX(8px);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            color: #333;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #ff4f81;
+            color: white;
+            padding: 16px;
+        }
+
+        td {
+            padding: 14px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background: #ffe0ec;
+        }
+
+        button {
+            display: block;
+            margin: 25px auto 0;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #ff4f81, #ff9a44);
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌸 Welcome To My Website 🌸</h1>
+    <p>✨ Learning HTML & CSS is Fun! ✨</p>
+
+    <h2>📚 My Favorite Subjects</h2>
+
+    <ul>
+        <li>💻 Computer Science</li>
+        <li>📐 Mathematics</li>
+        <li>🔬 Science</li>
+        <li>🌍 English</li>
+        <li>🎨 Creative Design</li>
+    </ul>
+
+    <h2>📋 Student Information Table</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Class</th>
+            <th>Result</th>
+        </tr>
+
+        <tr>
+            <td>Riya</td>
+            <td>16</td>
+            <td>10</td>
+            <td>90%</td>
+        </tr>
+
+        <tr>
+            <td>Samia</td>
+            <td>17</td>
+            <td>11</td>
+            <td>95%</td>
+        </tr>
+
+        <tr>
+            <td>Arif</td>
+            <td>16</td>
+            <td>10</td>
+            <td>85%</td>
+        </tr>
+    </table>
+
+    <button onclick="showMessage()">
+        Click Me 💖
+    </button>
+
+    <footer>
+        <h3>💜 Thank You For Visiting 💜</h3>
+        <p>Made With Love ❤️</p>
+    </footer>
+
+</div>
+
+<script>
+    function showMessage() {
+        alert("Welcome to my beautiful website! 💖");
+    }
+</script>
+
+</body>
+</html>
